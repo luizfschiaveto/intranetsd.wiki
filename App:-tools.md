@@ -1,0 +1,1 @@
+Esse aplicativo configura a página que redireciona o cliente ao nosso Trello institucional e ao nosso repositório online no Google Drive.
