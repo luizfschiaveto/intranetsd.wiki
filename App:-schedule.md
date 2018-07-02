@@ -1,0 +1,1 @@
+Esse aplicativo configura a funcionalidade de marcação de horários para uso das nossas salas administrativas, a partir de uma interface no portal do administrador do site. Futuramente, cada usuário do site terá um login próprio e poderá marcar horários sem o intermédio de um administrador.
