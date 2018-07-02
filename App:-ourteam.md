@@ -1,0 +1,1 @@
+Esse aplicativo essencialmente configura duas páginas HTML que descrevem o organograma da ONG, o funcionamento dos departamentos administrativos e os professores voluntários do CASDVest e do Casdinho.
